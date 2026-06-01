@@ -1,0 +1,16 @@
+C:\Users\utente\Desktop\ewr\Elsword History\Elsword History\bin\Release\Elsword History.exe.config
+C:\Users\utente\Desktop\ewr\Elsword History\Elsword History\bin\Release\Elsword History.exe
+C:\Users\utente\Desktop\ewr\Elsword History\Elsword History\obj\Release\MainForm.resources
+C:\Users\utente\Desktop\ewr\Elsword History\Elsword History\obj\Release\Elsword History.csproj.GenerateResource.cache
+C:\Users\utente\Desktop\ewr\Elsword History\Elsword History\obj\Release\Elsword History.csproj.CoreCompileInputs.cache
+C:\Users\utente\Desktop\ewr\Elsword History\Elsword History\obj\Release\Elsword History.exe
+C:\Users\utente\Desktop\ewr\Elsword History\Elsword History\obj\Release\Elsword_History.Properties.Resources.resources
+C:\Users\utente\Desktop\ewr\Elsword History\Elsword History\obj\Release\Elsword History.csproj.AssemblyReference.cache
+C:\Users\utente\Desktop\Computer\Developing\Progetti\Elsword History\Elsword History\bin\Release\Elsword History.exe.config
+C:\Users\utente\Desktop\Computer\Developing\Progetti\Elsword History\Elsword History\bin\Release\Elsword History.exe
+C:\Users\utente\Desktop\Computer\Developing\Progetti\Elsword History\Elsword History\obj\Release\Elsword History.csproj.AssemblyReference.cache
+C:\Users\utente\Desktop\Computer\Developing\Progetti\Elsword History\Elsword History\obj\Release\MainForm.resources
+C:\Users\utente\Desktop\Computer\Developing\Progetti\Elsword History\Elsword History\obj\Release\Elsword_History.Properties.Resources.resources
+C:\Users\utente\Desktop\Computer\Developing\Progetti\Elsword History\Elsword History\obj\Release\Elsword History.csproj.GenerateResource.cache
+C:\Users\utente\Desktop\Computer\Developing\Progetti\Elsword History\Elsword History\obj\Release\Elsword History.csproj.CoreCompileInputs.cache
+C:\Users\utente\Desktop\Computer\Developing\Progetti\Elsword History\Elsword History\obj\Release\Elsword History.exe
